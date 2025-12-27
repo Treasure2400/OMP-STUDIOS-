@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OMP STUDIOS</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="logo">OMP STUDIOS</div>
+<div class="tagline">Luxury • Creative • Futuristic Photography</div>
+
+<nav>
+  <a href="#" onclick="showSection('about')">Home</a>
+  <a href="#" onclick="showSection('portfolio')">Portfolio</a>
+  <a href="#" onclick="showSection('book')">Book a Session</a>
+  <a href="#" onclick="showSection('contact')">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>THE OMP STUDIOS EXPERIENCE</h2>
+  <p>Photography beyond moments.</p>
+</section>
+
+<section id="portfolio" class="hidden">
+  <h2>Portfolio</h2>
+  <p><a href="https://instagram.com/omp_moments" target="_blank">View Instagram</a></p>
+</section>
+
+<section id="book" class="hidden">
+  <h2>BOOK A SESSION</h2>
+  <form onsubmit="sendToWhatsApp(event)">
+    <input id="name" placeholder="Full Name" required>
+    <input id="phone" placeholder="Phone" required>
+    <select id="session" required>
+      <option>Portrait</option>
+      <option>Event</option>
+    </select>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<section id="contact" class="hidden">
+  <h2>CONTACT</h2>
+  <p>Email: ompstudios00@gmail.com</p>
+</section>
+
+<footer>© 2026 OMP STUDIOS</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
